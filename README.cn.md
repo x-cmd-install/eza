@@ -38,22 +38,22 @@ x install eza
 
 ## 流行度
 
-- **Star**: 24,393 · **Fork**: 589 · **开放 issue**: 704 · **贡献者**: 123
+- **Star**: 24,406 · **Fork**: 590 · **开放 issue**: 705 · **贡献者**: 123
 
 ## 累计统计
 
-- **发布数**: 96 · **已合并 PR**: 701 · **开放 PR**: 210 · **已关闭 issue**: 407 · **开放 issue**: 297 · **提交数**: 3372
+- **发布数**: 96 · **已合并 PR**: 701 · **开放 PR**: 210 · **已关闭 issue**: 407 · **开放 issue**: 298 · **提交数**: 3372
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 21 | 0 | 4 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 35 | 0 | 6 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 52 | 1 | 9 | 0 |
-| last180d | 2026-06-13 | 1 | 4 | 106 | 3 | 45 | 10 |
-| 360d | 2025-12-15 | 1 | 11 | 147 | 11 | 86 | 28 |
-| last720d | 2024-12-20 | 26 | 146 | 182 | 79 | 158 | 227 |
+| 30d | 2026-11-11 | 0 | 0 | 20 | 0 | 5 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 34 | 0 | 7 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 51 | 1 | 9 | 0 |
+| last180d | 2026-06-14 | 1 | 4 | 106 | 3 | 46 | 10 |
+| 360d | 2025-12-16 | 1 | 11 | 147 | 11 | 87 | 28 |
+| last720d | 2024-12-21 | 26 | 146 | 182 | 79 | 159 | 227 |
 
 ## Release 资产
 
@@ -76,25 +76,6 @@ x install eza
 | [eza_x86_64-unknown-linux-musl.zip](https://github.com/eza-community/eza/releases/download/v0.23.5/eza_x86_64-unknown-linux-musl.zip) | 1.3 MiB | `native/linux/x64/musl` |
 | [man-0.23.5.tar.gz](https://github.com/eza-community/eza/releases/download/v0.23.5/man-0.23.5.tar.gz) | 10.3 KiB | `native/unknown` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/eza) 上共有 **219** 个发行版报告此项目。**72** 个 ✅ 已是最新上游版本，**97** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.23.5` | ✅ latest |
-| Debian 14 | `0.23.5` | ✅ latest |
-| Debian 13 | `0.21.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.23.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.18.2` | ⚠️ outdated |
-| Arch | `0.23.5` | ✅ latest |
-| Homebrew | `0.23.5` | ✅ latest |
-| Fedora rawhide | `0.23.5` | ✅ latest |
-| Nix unstable | `0.23.5` | ✅ latest |
-| Void | `0.23.5` | ✅ latest |
-| Alpine edge | `0.23.5` | ✅ latest |
-| openSUSE Tumbleweed | `0.23.5` | ✅ latest |
-
 ## 改进这些数据
 
 eza 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `eza` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +85,4 @@ eza 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:51:23Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:48:14Z._
