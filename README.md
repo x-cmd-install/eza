@@ -38,22 +38,22 @@ Total: **15,918** lines of code across **271** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 24,406 · **Forks**: 590 · **Open issues**: 705 · **Contributors**: 123
+- **Stars**: 24,312 · **Forks**: 589 · **Open issues**: 705 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 701 · **Open PRs**: 210 · **Closed issues**: 407 · **Open issues**: 298 · **Commits**: 3372
+- **Releases**: 96 · **Merged PRs**: 701 · **Open PRs**: 211 · **Closed issues**: 407 · **Open issues**: 298 · **Commits**: 3372
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 20 | 0 | 5 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 34 | 0 | 7 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 51 | 1 | 9 | 0 |
-| last180d | 2026-06-14 | 1 | 4 | 106 | 3 | 46 | 10 |
-| 360d | 2025-12-16 | 1 | 11 | 147 | 11 | 87 | 28 |
-| last720d | 2024-12-21 | 26 | 146 | 182 | 79 | 159 | 227 |
+| 30d | 2026-11-12 | 0 | 0 | 20 | 0 | 5 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 35 | 0 | 7 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 51 | 0 | 9 | 0 |
+| last180d | 2026-06-15 | 1 | 4 | 106 | 3 | 45 | 10 |
+| 360d | 2025-12-17 | 1 | 11 | 147 | 11 | 87 | 28 |
+| last720d | 2024-12-22 | 26 | 146 | 183 | 79 | 159 | 227 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for eza lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:48:13Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:22:28Z._
