@@ -1,78 +1,3 @@
-- repo: wakemeops
-  subrepo: terminal
-  binname: eza
-  visiblename: eza
-  version: 0.16.1
-  origversion: 0.16.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: eza
-  visiblename: eza
-  version: 0.16.0
-  origversion: 0.16.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: terminal
-  binname: eza
-  visiblename: eza
-  version: 0.15.3
-  origversion: 0.15.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: rust-eza
-  binnames:
-    - librust-eza-dev
-    - eza
-  visiblename: rust-eza
-  version: 0.23.5
-  origversion: 0.23.5-5
-  status: newest
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - git@rxv.cc
-    - infinity0@debian.org
-    - sylvestre@debian.org
-  categories:
-    - misc
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: eza
-  binname: eza
-  visiblename: eza
-  version: 0.23.5
-  origversion: 0.23.5-2
-  status: newest
-  summary: A modern replacement for ls (community fork of exa)
-  licenses:
-    - EUPL-1.2
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: eza
-  binname: eza
-  visiblename: eza
-  version: 0.23.5
-  origversion: 0.23.5-2
-  status: newest
-  summary: A modern replacement for ls (community fork of exa)
-  licenses:
-    - EUPL-1.2
-- repo: wakemeops
-  subrepo: terminal
-  binname: eza
-  visiblename: eza
-  version: 0.15.2
-  origversion: 0.15.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: aerynos
   srcname: eza
   visiblename: eza
@@ -225,15 +150,6 @@
     - jakub@jirutka.cz
   licenses:
     - MIT
-- repo: wakemeops
-  subrepo: terminal
-  binname: eza
-  visiblename: eza
-  version: 0.15.1
-  origversion: 0.15.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: alpine_3_21
   subrepo: community
   srcname: eza
@@ -824,15 +740,6 @@
     - sylvestre@debian.org
   categories:
     - misc
-- repo: wakemeops
-  subrepo: terminal
-  binname: eza
-  visiblename: eza
-  version: 0.15.0
-  origversion: 0.15.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
 - repo: debian_unstable
   subrepo: sid/main
   srcname: rust-eza
@@ -864,6 +771,57 @@
     - git@rxv.cc
     - infinity0@debian.org
     - sylvestre@debian.org
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: rust-eza
+  binnames:
+    - librust-eza-dev
+    - eza
+  visiblename: rust-eza
+  version: 0.23.5
+  origversion: 0.23.5-5
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - git@rxv.cc
+    - infinity0@debian.org
+    - sylvestre@debian.org
+  categories:
+    - misc
+- repo: fedora_40
+  subrepo: updates
+  srcname: rust-eza
+  binnames:
+    - eza
+    - rust-eza-devel
+    - rust-eza+default-devel
+    - rust-eza+git-devel
+    - rust-eza+git2-devel
+    - rust-eza-debuginfo
+    - rust-eza-debugsource
+  visiblename: rust-eza
+  version: 0.19.3
+  origversion: 0.19.3-1.fc40
+  status: outdated
+  summary: Modern replacement for ls
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: mageia_cauldron
+  subrepo: core/release
+  srcname: rust-eza
+  binnames:
+    - eza
+  visiblename: rust-eza
+  version: 0.23.5
+  origversion: 0.23.5-2.mga11
+  status: newest
+  summary: Modern replacement for ls
+  licenses:
+    - EUPL-1.2
+  categories:
+    - Development/Rust
 - repo: fedora_40
   subrepo: release
   srcname: rust-eza
@@ -885,8 +843,8 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_40
-  subrepo: updates
+- repo: fedora_41
+  subrepo: release
   srcname: rust-eza
   binnames:
     - eza
@@ -897,9 +855,9 @@
     - rust-eza-debuginfo
     - rust-eza-debugsource
   visiblename: rust-eza
-  version: 0.19.3
-  origversion: 0.19.3-1.fc40
-  status: outdated
+  version: 0.18.11
+  origversion: 0.18.11-2.fc41
+  status: legacy
   summary: Modern replacement for ls
   licenses:
     - MIT
@@ -920,26 +878,6 @@
   version: 0.19.3
   origversion: 0.19.3-1.fc41
   status: outdated
-  summary: Modern replacement for ls
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: rust-eza
-  binnames:
-    - eza
-    - rust-eza-devel
-    - rust-eza+default-devel
-    - rust-eza+git-devel
-    - rust-eza+git2-devel
-    - rust-eza-debuginfo
-    - rust-eza-debugsource
-  visiblename: rust-eza
-  version: 0.18.11
-  origversion: 0.18.11-2.fc41
-  status: legacy
   summary: Modern replacement for ls
   licenses:
     - MIT
@@ -986,26 +924,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: rust-eza
-  binnames:
-    - eza
-    - rust-eza-devel
-    - rust-eza+default-devel
-    - rust-eza+git-devel
-    - rust-eza+git2-devel
-    - rust-eza-debuginfo
-    - rust-eza-debugsource
-  visiblename: rust-eza
-  version: 0.23.5
-  origversion: 0.23.5-1.fc44
-  status: newest
-  summary: Modern replacement for ls
-  licenses:
-    - EUPL-1.2
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: rust-eza
   binnames:
@@ -1020,6 +938,26 @@
   version: 0.23.4
   origversion: 0.23.4-1.fc44
   status: legacy
+  summary: Modern replacement for ls
+  licenses:
+    - EUPL-1.2
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: rust-eza
+  binnames:
+    - eza
+    - rust-eza-devel
+    - rust-eza+default-devel
+    - rust-eza+git-devel
+    - rust-eza+git2-devel
+    - rust-eza-debuginfo
+    - rust-eza-debugsource
+  visiblename: rust-eza
+  version: 0.23.5
+  origversion: 0.23.5-1.fc44
+  status: newest
   summary: Modern replacement for ls
   licenses:
     - EUPL-1.2
@@ -1070,7 +1008,7 @@
   binname: eza
   visiblename: sysutils/eza
   version: 0.23.5
-  origversion: 0.23.5_3
+  origversion: 0.23.5_4
   status: newest
   summary: Modern, maintained replacement for ls
   maintainers:
@@ -1094,6 +1032,59 @@
     - Unicode-3.0
   categories:
     - sys-apps
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: eza
+  binname: eza
+  visiblename: eza
+  version: 0.23.5
+  origversion: 0.23.5-2
+  status: newest
+  summary: A modern replacement for ls (community fork of exa)
+  licenses:
+    - EUPL-1.2
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: eza
+  binname: eza
+  visiblename: eza
+  version: 0.23.5
+  origversion: 0.23.5-2
+  status: newest
+  summary: A modern replacement for ls (community fork of exa)
+  licenses:
+    - EUPL-1.2
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: eza
+  binname: eza
+  visiblename: eza
+  version: 0.23.5
+  origversion: 0.23.5-2
+  status: newest
+  summary: A modern replacement for ls (community fork of exa)
+  licenses:
+    - EUPL-1.2
+- repo: msys2_clang64
+  srcname: mingw-w64-eza
+  binname: mingw-w64-clang-x86_64-eza
+  visiblename: mingw-w64-clang-x86_64-eza
+  version: 0.23.5
+  origversion: 0.23.5-2
+  status: newest
+  summary: A modern, maintained replacement for ls (mingw-w64)
+  licenses:
+    - spdx:EUPL-1.2
+- repo: msys2_clangarm64
+  srcname: mingw-w64-eza
+  binname: mingw-w64-clang-aarch64-eza
+  visiblename: mingw-w64-clang-aarch64-eza
+  version: 0.23.5
+  origversion: 0.23.5-2
+  status: newest
+  summary: A modern, maintained replacement for ls (mingw-w64)
+  licenses:
+    - spdx:EUPL-1.2
 - repo: gentoo
   srcname: sys-apps/eza
   visiblename: sys-apps/eza
@@ -1305,51 +1296,6 @@
     - EUPL-1.2
   categories:
     - Development/Rust
-- repo: mageia_cauldron
-  subrepo: core/release
-  srcname: rust-eza
-  binnames:
-    - eza
-  visiblename: rust-eza
-  version: 0.23.5
-  origversion: 0.23.5-2.mga11
-  status: newest
-  summary: Modern replacement for ls
-  licenses:
-    - EUPL-1.2
-  categories:
-    - Development/Rust
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: eza
-  binname: eza
-  visiblename: eza
-  version: 0.23.5
-  origversion: 0.23.5-2
-  status: newest
-  summary: A modern replacement for ls (community fork of exa)
-  licenses:
-    - EUPL-1.2
-- repo: msys2_clang64
-  srcname: mingw-w64-eza
-  binname: mingw-w64-clang-x86_64-eza
-  visiblename: mingw-w64-clang-x86_64-eza
-  version: 0.23.5
-  origversion: 0.23.5-2
-  status: newest
-  summary: A modern, maintained replacement for ls (mingw-w64)
-  licenses:
-    - spdx:EUPL-1.2
-- repo: msys2_clangarm64
-  srcname: mingw-w64-eza
-  binname: mingw-w64-clang-aarch64-eza
-  visiblename: mingw-w64-clang-aarch64-eza
-  version: 0.23.5
-  origversion: 0.23.5-2
-  status: newest
-  summary: A modern, maintained replacement for ls (mingw-w64)
-  licenses:
-    - spdx:EUPL-1.2
 - repo: msys2_ucrt64
   srcname: mingw-w64-eza
   binname: mingw-w64-ucrt-x86_64-eza
@@ -1533,7 +1479,7 @@
     - eza-fish-completion
   visiblename: eza
   version: 0.23.5
-  origversion: 0.23.5-1.3
+  origversion: 0.23.5-1.4
   status: newest
   summary: Replacement for ls written in Rust
   licenses:
@@ -2395,6 +2341,19 @@
     - sylvestre@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: eza-git
+  binname: eza-git
+  visiblename: eza-git
+  version: 0.20.7.r0.g29afcb5
+  origversion: 0.20.7.r0.g29afcb5-1
+  status: rolling
+  summary: A modern replacement for ls (community fork of exa)
+  maintainers:
+    - zefr0x@aur
+    - txtsd@aur
+  licenses:
+    - EUPL-1.2
 - repo: void_x86_64
   subrepo: x86_64
   srcname: eza
@@ -2660,6 +2619,60 @@
   subrepo: terminal
   binname: eza
   visiblename: eza
+  version: 0.16.1
+  origversion: 0.16.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: eza
+  visiblename: eza
+  version: 0.16.0
+  origversion: 0.16.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: eza
+  visiblename: eza
+  version: 0.15.3
+  origversion: 0.15.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: eza
+  visiblename: eza
+  version: 0.15.2
+  origversion: 0.15.2-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: eza
+  visiblename: eza
+  version: 0.15.1
+  origversion: 0.15.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: eza
+  visiblename: eza
+  version: 0.15.0
+  origversion: 0.15.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: terminal
+  binname: eza
+  visiblename: eza
   version: 0.14.2
   origversion: 0.14.2-1~ops2deb
   status: legacy
@@ -2728,15 +2741,6 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: wikidata
-  srcname: Q122357922
-  visiblename: eza
-  version: 0.23.5
-  origversion: null
-  status: newest
-  summary: modern replacement for ls
-  licenses:
-    - European Union Public Licence 1.2
 - repo: yacp
   srcname: eza
   binnames:
